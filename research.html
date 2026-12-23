@@ -1,94 +1,549 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TZ's Homepage - Research</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-</head>
-
-<body>
-    <header>
-        <div class="container">
-            <nav>
-                <a href="index.html" class="logo">TZ's Homepage</a>
-                <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="research.html" class="active">Research</a></li>
-                    <li><a href="code.html">Code</a></li>
-                    <li><a href="cv.html">CV</a></li>
-                </ul>
-            </nav>
-        </div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Publications · Xianzhe TZ Tang</title>
+    <meta
+      name="description"
+      content="Selected papers by Xianzhe TZ Tang on supernova cosmology, strong gravitational lensing and dark energy."
+    />
+    <meta name="theme-color" content="#0b0e19" />
+    <meta property="og:title" content="Publications · Xianzhe TZ Tang" />
+    <meta
+      property="og:description"
+      content="Selected papers by Xianzhe TZ Tang on supernova cosmology, strong gravitational lensing and dark energy."
+    />
+    <link rel="icon" href="favicon.svg?v=a" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="fonts/newsreader-latin-standard-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body class="inside" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="wrap bar">
+        <a class="mark" href="index.html" aria-label="Xianzhe TZ Tang, home">
+          <img src="images/logo.svg" alt="" width="408" height="306" />
+        </a>
+        <button hidden type="button" id="menu" aria-expanded="false" aria-label="Menu" aria-controls="nav">
+          <svg
+            class="icon i-menu"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M2 7h20M2 16h20" /></svg
+          ><svg
+            class="icon i-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
+        <nav id="nav" aria-label="Main">
+          <a href="index.html">Home</a><a href="index.html#research">Research</a
+          ><a href="research.html" aria-current="page">Publications</a><a href="code.html">Software</a
+          ><a href="cv.html"
+            ><svg
+              class="icon i-file"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M4.5 4v16a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8l-6-6h-7a2 2 0 0 0-2 2Zm9-2v6h6M8.5 12h7m-7 4h5"
+              /></svg
+            >CV</a
+          >
+        </nav>
+      </div>
     </header>
-
-    <main class="container">
-        <section class="content-card">
-            <h1>Research</h1>
-
-            <article>
-                <h3>Uniting the Observed Dynamical Dark Energy Preference with the Discrepancies in Ω m and H 0 across
-                    Cosmological Probes</h3>
-                <img src="images/bestw0wa_to_lcdm.png" alt="Dynamical Dark Energy Preference" class="research-img">
-                <p><a href="https://iopscience.iop.org/article/10.3847/2041-8213/adc4da" target="_blank">View Paper</a>
-                </p>
-            </article>
-            <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
-
-            <article>
-                <h3>Analyzing line-of-sight selection biases in galaxy-scale strong lensing with external convergence
-                    and shear</h3>
-                <img src="images/los.png" alt="Line of Sight Analysis" class="research-img">
-                <p>In regions of strong lensing, while the main contribution is primarily from a single massive
-                    deflecting body, the effects of line-of-sight directions known as external convergence and external
-                    shear could significantly influence observable quantities and need to be well modeled. This project
-                    focuses on the simulation and analysis of the effects of line-of-sight (LOS) structures on strong
-                    gravitational lensing, particularly external convergence and shear. It involves creating large-scale
-                    structure simulations and sub-structure ray-tracing halos-rendering within a light cone, which are
-                    then used to render high-resolution weak lensing maps for convergence and shear (κ & γ).</p>
-                <p><a href="https://iopscience.iop.org/article/10.1088/1475-7516/2025/10/043" target="_blank">View
-                        Paper</a></p>
-                <p><a href="https://docs.google.com/presentation/d/1acjGckW52n4lzXv11HjXkGbHKmeZb_ANvTKfvykCNxs/edit?usp=sharing"
-                        target="_blank">View Slides</a></p>
-            </article>
-            <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
-
-            <article>
-                <h3>LSST galaxy-galaxy strong lensing pipeline</h3>
-                <img src="images/slsim.png" alt="LSST Pipeline Simulation" class="research-img">
-                <p>In anticipation of the immense data expected from LSST, which includes substantial examples of
-                    galaxy-galaxy lenses. Dataset from simulation pipeline before the advent of large-scale surveys like
-                    LSST can help get a better assessment and correction with the systematic errors for both statistical
-                    and individual lens modeling and cosmology analysis.</p>
-                <p>This project for the pipeline focused on the galaxy scale strong lensing effects and the development
-                    of a full-sky simulation of a strong gravitational lenses population, implementing simulations of
-                    galaxy-galaxy strong lensing using Schechter luminosity function from Skypy and strong lensing
-                    modules from Lenstronomy achieved population analysis and image generation.</p>
-                <p><em>- Paper in preparation</em></p>
-            </article>
-            <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
-
-            <article>
-                <h3>Others</h3>
-                <ul>
-                    <li><a href="https://orcid.org/my-orcid?orcid=0009-0007-3185-7030" target="_blank">ORCID Profile</a>
-                    </li>
-                    <li><a href="https://iopscience.iop.org/article/10.1088/1742-6596/2364/1/012053"
-                            target="_blank">doi:10.1088/1742-6596/2364/1/012053</a></li>
-                </ul>
-            </article>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 Xianzhe Tang. All rights reserved.</p>
+    <main class="wrap inner" id="main">
+      <h1>Publications</h1>
+      <div class="lead">
+        <div class="links">
+          <a class="text-link" href="https://inspirehep.net/authors/2913371"
+            >INSPIRE<svg
+              class="icon i-out"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a
+            class="text-link"
+            href="https://scixplorer.org/search?n=10&amp;p=1&amp;q=orcid%3A%220009-0007-3185-7030%22"
+            >SciXplorer<svg
+              class="icon i-out"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg></a
+          ><a class="text-link" href="https://orcid.org/0009-0007-3185-7030"
+            >ORCID<svg
+              class="icon i-out"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 19 19 5M6 5h13v13" /></svg
+          ></a>
         </div>
-    </footer>
-</body>
+      </div>
+      <section>
+        <h2>First-author papers</h2>
+        <article class="entry" id="twilight">
+          <div class="date">2026<span>Preprint</span></div>
+          <div>
+            <h3>
+              <a href="https://arxiv.org/abs/2611.25317"
+                >Design and Forecasts for a Rubin Twilight Program for Nearby Type Ia Supernovae</a
+              >
+            </h3>
+            <p class="authors">Xianzhe TZ Tang, Dillon Brout, Christopher W. Stubbs et al.</p>
+            <p>
+              We simulated short twilight visits to nearby supernovae discovered by other surveys. In one
+              year, 230 additional Type Ia supernovae passed our quality cuts. When combined with more distant
+              samples, the twilight data reduced the forecast statistical uncertainty on the dark energy
+              parameter <i>w</i><sub>a</sub> by 10%.
+            </p>
+            <div class="links">
+              <a class="text-link" href="https://arxiv.org/abs/2611.25317"
+                >arXiv<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a class="text-link" href="https://arxiv.org/pdf/2611.25317"
+                >PDF<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a class="text-link" href="https://github.com/trivialTZ/Lsst-Twilight-SNe"
+                >Observation planner<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+            </div>
+          </div>
+        </article>
+        <article class="entry" id="lensing">
+          <div class="date">2025<span>JCAP 10, 043</span></div>
+          <div>
+            <h3>
+              <a href="https://doi.org/10.1088/1475-7516/2025/10/043"
+                >Analyzing line-of-sight selection biases in galaxy-scale strong lensing with external
+                convergence and shear</a
+              >
+            </h3>
+            <p class="authors">Xianzhe TZ Tang, Simon Birrer, Anowar J. Shajib et al.</p>
+            <p>
+              Requiring a minimum separation between lensed images favors some lines of sight over others. We
+              combined simulations of large-scale structure with detailed models of individual halos to
+              quantify the effect on measurements of the Hubble constant.
+            </p>
+            <div class="links">
+              <a class="text-link" href="https://doi.org/10.1088/1475-7516/2025/10/043"
+                >Journal<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a class="text-link" href="https://arxiv.org/abs/2506.04201"
+                >arXiv<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a class="text-link" href="https://arxiv.org/pdf/2506.04201"
+                >PDF<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a class="text-link" href="https://github.com/LSST-strong-lensing/slsim/pull/64"
+                >Code<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a
+                class="text-link"
+                href="https://docs.google.com/presentation/d/1acjGckW52n4lzXv11HjXkGbHKmeZb_ANvTKfvykCNxs/edit?usp=sharing"
+                >Slides<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+            </div>
+            <details>
+              <summary>View research figure</summary>
+              <figure>
+                <a href="images/los.webp"
+                  ><img
+                    src="images/los.webp"
+                    alt="The SLSim workflow for predicting which strong lenses a survey will select and measuring biases in the selected sample."
+                    loading="lazy"
+                /></a>
+                <figcaption>
+                  The SLSim workflow for predicting which strong lenses a survey will select and measuring
+                  biases in the selected sample.
+                </figcaption>
+              </figure>
+            </details>
+          </div>
+        </article>
+        <article class="entry" id="dark-energy">
+          <div class="date">2025<span>ApJL 983, L27</span></div>
+          <div>
+            <h3>
+              <a href="https://doi.org/10.3847/2041-8213/adc4da"
+                >Uniting the Observed Dynamical Dark Energy Preference with the Discrepancies in Ω<sub>m</sub>
+                and H<sub>0</sub> across Cosmological Probes</a
+              >
+            </h3>
+            <p class="authors">Xianzhe TZ Tang, Dillon Brout, Tanvi Karwal et al.</p>
+            <p>
+              What happens if dark energy evolves but we fit the data assuming it stays constant? In
+              simulations, the inferred matter density shifted in different directions for different probes.
+              Both evolving dark energy and systematic errors could explain the pattern.
+            </p>
+            <div class="links">
+              <a class="text-link" href="https://doi.org/10.3847/2041-8213/adc4da"
+                >Journal<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a class="text-link" href="https://arxiv.org/abs/2412.04430"
+                >arXiv<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a class="text-link" href="https://arxiv.org/pdf/2412.04430"
+                >PDF<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a class="text-link" href="https://github.com/trivialTZ/DM_DE_Signals_in_SNe_BAO_CMB"
+                >Code<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+            </div>
+            <details>
+              <summary>View research figure</summary>
+              <figure>
+                <a href="images/bestw0wa_to_lcdm.webp"
+                  ><img
+                    src="images/bestw0wa_to_lcdm.webp"
+                    alt="Simulated constraints on matter density and the Hubble constant from supernovae, baryon acoustic oscillations and the cosmic microwave background."
+                    loading="lazy"
+                /></a>
+                <figcaption>
+                  Simulated constraints on matter density and the Hubble constant from supernovae, baryon
+                  acoustic oscillations and the cosmic microwave background.
+                </figcaption>
+              </figure>
+            </details>
+          </div>
+        </article>
+      </section>
+      <section>
+        <h2>Collaborative work</h2>
+        <article class="entry" id="debass">
+          <div class="date">2026<span>ApJ 1002, 146</span></div>
+          <div>
+            <h3>
+              <a href="https://doi.org/10.3847/1538-4357/ae48ff"
+                >The Dark Energy Bedrock All-sky Supernova Program: Motivation, Design, Implementation, and
+                Preliminary Data Release</a
+              >
+            </h3>
+            <p class="authors">Nora F. Sherman et al.</p>
 
+            <div class="links">
+              <a class="text-link" href="https://doi.org/10.3847/1538-4357/ae48ff"
+                >Journal<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a class="text-link" href="https://arxiv.org/abs/2508.10878"
+                >arXiv<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a class="text-link" href="https://arxiv.org/pdf/2508.10878"
+                >PDF<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+            </div>
+          </div>
+        </article>
+        <article class="entry" id="roman">
+          <div class="date">2025<span>ApJ 986, 42</span></div>
+          <div>
+            <h3>
+              <a href="https://doi.org/10.3847/1538-4357/adc24f"
+                >The Roman View of Strong Gravitational Lenses</a
+              >
+            </h3>
+            <p class="authors">Bryce Wedig et al.</p>
+
+            <div class="links">
+              <a class="text-link" href="https://doi.org/10.3847/1538-4357/adc24f"
+                >Journal<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a class="text-link" href="https://arxiv.org/abs/2506.03390"
+                >arXiv<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg></a
+              ><a class="text-link" href="https://arxiv.org/pdf/2506.03390"
+                >PDF<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="end">
+          <a href="index.html" class="signature">Xianzhe TZ Tang <span lang="zh-Hans">唐贤哲</span></a>
+          <div class="socials">
+            <a class="contact" href="mailto:tztang@bu.edu"
+              ><svg
+                class="icon i-mail"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="2" y="4" width="20" height="16" rx="3" />
+                <path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6" /></svg
+              >tztang@bu.edu</a
+            >
+            <a class="contact" href="https://github.com/trivialTZ"
+              ><svg
+                class="icon i-github"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  stroke="none"
+                  fill="currentColor"
+                  d="M12 .6A11.7 11.7 0 0 0 8.3 23.4c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8 0-.7 0-.7 1.2.1 1.8 1.3 1.8 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.4-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.2 11.2 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.7.3 2.9.2 3.2.7.8 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.1c0 .3.2.7.8.7A11.7 11.7 0 0 0 12 .6Z"
+                /></svg
+              >GitHub</a
+            >
+            <a class="contact" href="https://orcid.org/0009-0007-3185-7030"
+              ><svg
+                class="icon i-orcid"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="11" stroke-width="1.7" />
+                <circle cx="7.5" cy="6.9" r=".98" stroke="none" fill="currentColor" />
+                <path d="M7.5 10v7M11 7.5V17h2.6a4.75 4.75 0 0 0 0-9.5Z" /></svg
+              >ORCID</a
+            >
+          </div>
+        </div>
+        <div class="colophon">
+          <span>© 2026 Xianzhe TZ Tang</span><a href="credits.html">Image credits</a
+          ><a href="#top"
+            >Back to top
+            <svg
+              class="icon i-up"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 20V4m-7 7 7-7 7 7" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

@@ -1,78 +1,418 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TZ's Homepage - Code</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-</head>
-
-<body>
-    <header>
-        <div class="container">
-            <nav>
-                <a href="index.html" class="logo">TZ's Homepage</a>
-                <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="research.html">Research</a></li>
-                    <li><a href="code.html" class="active">Code</a></li>
-                    <li><a href="cv.html">CV</a></li>
-                </ul>
-            </nav>
-        </div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Software · Xianzhe TZ Tang</title>
+    <meta
+      name="description"
+      content="Open research software, survey planning and observing tools by Xianzhe TZ Tang."
+    />
+    <meta name="theme-color" content="#0b0e19" />
+    <meta property="og:title" content="Software · Xianzhe TZ Tang" />
+    <meta
+      property="og:description"
+      content="Open research software, survey planning and observing tools by Xianzhe TZ Tang."
+    />
+    <link rel="icon" href="favicon.svg?v=a" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="fonts/newsreader-latin-standard-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body class="inside" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="wrap bar">
+        <a class="mark" href="index.html" aria-label="Xianzhe TZ Tang, home">
+          <img src="images/logo.svg" alt="" width="408" height="306" />
+        </a>
+        <button hidden type="button" id="menu" aria-expanded="false" aria-label="Menu" aria-controls="nav">
+          <svg
+            class="icon i-menu"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M2 7h20M2 16h20" /></svg
+          ><svg
+            class="icon i-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
+        <nav id="nav" aria-label="Main">
+          <a href="index.html">Home</a><a href="index.html#research">Research</a
+          ><a href="research.html">Publications</a><a href="code.html" aria-current="page">Software</a
+          ><a href="cv.html"
+            ><svg
+              class="icon i-file"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M4.5 4v16a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8l-6-6h-7a2 2 0 0 0-2 2Zm9-2v6h6M8.5 12h7m-7 4h5"
+              /></svg
+            >CV</a
+          >
+        </nav>
+      </div>
     </header>
-
-    <main class="container">
-        <section class="content-card">
-            <h1>Code</h1>
-
-            <article>
-                <h3><a href="https://github.com/LSST-strong-lensing/slsim/pull/64" target="_blank">Line of sight</a>
-                </h3>
-                <p>Including Line-of-Sight Structure-Enhanced Ray-Tracing Halos Rendering for External Convergence and
-                    Shear; usage of large structure using GLASS package; the comparison using catalog from the
-                    Millennium Simulation.</p>
-                <p><a href="https://github.com/LSST-strong-lensing/slsim/pull/64" target="_blank">View on GitHub</a></p>
-            </article>
-            <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
-
-            <article>
-                <h3><a href="https://github.com/LSST-strong-lensing" target="_blank">Strong Lensing Simulation Pipeline
-                        (SLsim)</a></h3>
-                <p>"This repository provides the simulation tools for the purpose of conducting strong gravitational
-                    lensing science with the Vera C. Rubin Observatory. All the tools are open-source available."</p>
-                <p>My primary contribution to this pipeline is focused on galaxy-galaxy lensing.</p>
-                <p><a href="https://github.com/LSST-strong-lensing/slsim" target="_blank">View on GitHub</a></p>
-            </article>
-            <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
-
-            <article>
-                <h3><a href="https://trivialtz.github.io/findAvailableTransit/" target="_blank">Find Observable
-                        Transit</a></h3>
-                <p>This code is designed to identify observable transit events, enabling verification or simply for
-                    recreational observation, applicable at any location and time.</p>
-                <p><a href="https://trivialtz.github.io/findAvailableTransit/" target="_blank">View Project</a></p>
-            </article>
-            <hr style="border: 0; border-top: 1px solid #eee; margin: 20px 0;">
-
-            <article>
-                <h3><a href="https://github.com/trivialTZ/Lsst-Twilight-SNe" target="_blank">LSST Twilight Supernova
-                        Planner</a></h3>
-                <p>Planner for LSST Twilight Supernova observations.</p>
-                <p><a href="https://github.com/trivialTZ/Lsst-Twilight-SNe" target="_blank">View on GitHub</a></p>
-            </article>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 Xianzhe Tang. All rights reserved.</p>
+    <main class="wrap inner" id="main">
+      <h1>Software</h1>
+      <div class="lead">
+        <a class="text-link" href="https://github.com/trivialTZ"
+          >GitHub · trivialTZ<svg
+            class="icon i-out"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M6 5h13v13" /></svg
+        ></a>
+      </div>
+      <article class="entry software">
+        <div class="kicker">Transients</div>
+        <div>
+          <h3><a href="https://github.com/trivialTZ/tns-edp2-explorer">TNS × EDP2 Explorer</a></h3>
+          <p>
+            Explore public light curves, images and spectra for transients reported to the Transient Name
+            Server in the Rubin EDP2 footprint. Access to the Rubin candidate sample is restricted to data
+            rights holders.
+          </p>
+          <div class="links">
+            <a class="text-link" href="https://github.com/trivialTZ/tns-edp2-explorer"
+              >GitHub<svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg></a
+            ><a class="text-link" href="https://trivialtz.github.io/tns-edp2-explorer/"
+              >Open explorer<svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg
+            ></a>
+          </div>
         </div>
+      </article>
+      <article class="entry software">
+        <div class="kicker">Survey design</div>
+        <div>
+          <h3>
+            <a href="https://github.com/trivialTZ/Lsst-Twilight-SNe">LSST Twilight Supernova Planner</a>
+          </h3>
+          <p>
+            Choose which nearby supernovae to observe in a short twilight window. Compare observing schedules
+            under different priorities.
+          </p>
+          <div class="links">
+            <a class="text-link" href="https://github.com/trivialTZ/Lsst-Twilight-SNe"
+              >GitHub<svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg></a
+            ><a class="text-link" href="research.html#twilight"
+              >Related paper<svg
+                class="icon i-arrow"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+            ></a>
+          </div>
+        </div>
+      </article>
+      <article class="entry software">
+        <div class="kicker">Stellar populations</div>
+        <div>
+          <h3><a href="https://github.com/trivialTZ/hostsfh">hostsfh</a></h3>
+          <p>
+            A Python package for propagating uncertainties in a host galaxy’s star formation history into the
+            inferred time between star formation and a Type Ia explosion.
+          </p>
+          <div class="links">
+            <a class="text-link" href="https://github.com/trivialTZ/hostsfh"
+              >GitHub<svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg
+            ></a>
+          </div>
+        </div>
+      </article>
+      <article class="entry software">
+        <div class="kicker">Strong lensing</div>
+        <div>
+          <h3><a href="https://github.com/LSST-strong-lensing/slsim">SLSim</a></h3>
+          <p>
+            I contributed to simulations of galaxy–galaxy lenses and modeled how matter along the line of
+            sight changes lensing through external convergence and shear.
+          </p>
+          <div class="links">
+            <a class="text-link" href="https://github.com/LSST-strong-lensing/slsim"
+              >GitHub<svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg></a
+            ><a class="text-link" href="https://github.com/LSST-strong-lensing/slsim/pull/64"
+              >My contribution<svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg></a
+            ><a class="text-link" href="research.html#lensing"
+              >Related paper<svg
+                class="icon i-arrow"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+            ></a>
+          </div>
+          <details>
+            <summary>View research figure</summary>
+            <figure>
+              <a href="images/slsim.webp"
+                ><img
+                  src="images/slsim.webp"
+                  alt="A sample of simulated galaxy–galaxy lenses from the strong lensing pipeline."
+                  loading="lazy"
+              /></a>
+              <figcaption>
+                A sample of simulated galaxy–galaxy lenses from the strong lensing pipeline.
+              </figcaption>
+            </figure>
+          </details>
+        </div>
+      </article>
+      <article class="entry software">
+        <div class="kicker">Cosmology</div>
+        <div>
+          <h3>
+            <a href="https://github.com/trivialTZ/DM_DE_Signals_in_SNe_BAO_CMB"
+              >Testing dynamical dark energy</a
+            >
+          </h3>
+          <p>
+            Reproduce the simulations and figures that compare matter density and expansion rate estimates
+            across cosmological probes.
+          </p>
+          <div class="links">
+            <a class="text-link" href="https://github.com/trivialTZ/DM_DE_Signals_in_SNe_BAO_CMB"
+              >GitHub<svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg></a
+            ><a class="text-link" href="research.html#dark-energy"
+              >Related paper<svg
+                class="icon i-arrow"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+            ></a>
+          </div>
+        </div>
+      </article>
+      <article class="entry software">
+        <div class="kicker">Observing</div>
+        <div>
+          <h3><a href="https://github.com/trivialTZ/findAvailableTransit">Find Available Transit</a></h3>
+          <p>
+            Find exoplanets that will transit their stars while they are visible from your observing location.
+          </p>
+          <div class="links">
+            <a class="text-link" href="https://github.com/trivialTZ/findAvailableTransit"
+              >GitHub<svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg></a
+            ><a class="text-link" href="https://trivialtz.github.io/findAvailableTransit/"
+              >Open planner<svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg
+            ></a>
+          </div>
+        </div>
+      </article>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="end">
+          <a href="index.html" class="signature">Xianzhe TZ Tang <span lang="zh-Hans">唐贤哲</span></a>
+          <div class="socials">
+            <a class="contact" href="mailto:tztang@bu.edu"
+              ><svg
+                class="icon i-mail"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="2" y="4" width="20" height="16" rx="3" />
+                <path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6" /></svg
+              >tztang@bu.edu</a
+            >
+            <a class="contact" href="https://github.com/trivialTZ"
+              ><svg
+                class="icon i-github"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  stroke="none"
+                  fill="currentColor"
+                  d="M12 .6A11.7 11.7 0 0 0 8.3 23.4c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8 0-.7 0-.7 1.2.1 1.8 1.3 1.8 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.4-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.2 11.2 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.7.3 2.9.2 3.2.7.8 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.1c0 .3.2.7.8.7A11.7 11.7 0 0 0 12 .6Z"
+                /></svg
+              >GitHub</a
+            >
+            <a class="contact" href="https://orcid.org/0009-0007-3185-7030"
+              ><svg
+                class="icon i-orcid"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="11" stroke-width="1.7" />
+                <circle cx="7.5" cy="6.9" r=".98" stroke="none" fill="currentColor" />
+                <path d="M7.5 10v7M11 7.5V17h2.6a4.75 4.75 0 0 0 0-9.5Z" /></svg
+              >ORCID</a
+            >
+          </div>
+        </div>
+        <div class="colophon">
+          <span>© 2026 Xianzhe TZ Tang</span><a href="credits.html">Image credits</a
+          ><a href="#top"
+            >Back to top
+            <svg
+              class="icon i-up"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 20V4m-7 7 7-7 7 7" /></svg
+          ></a>
+        </div>
+      </div>
     </footer>
-</body>
-
+  </body>
 </html>

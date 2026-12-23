@@ -1,59 +1,643 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TZ's Homepage - Home</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-</head>
-
-<body>
-    <header>
-        <div class="container">
-            <nav>
-                <a href="index.html" class="logo">TZ's Homepage</a>
-                <ul class="nav-links">
-                    <li><a href="index.html" class="active">Home</a></li>
-                    <li><a href="research.html">Research</a></li>
-                    <li><a href="code.html">Code</a></li>
-                    <li><a href="cv.html">CV</a></li>
-                </ul>
-            </nav>
-        </div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Xianzhe TZ Tang · Observational Cosmology</title>
+    <meta
+      name="description"
+      content="Xianzhe TZ Tang (唐贤哲), astronomy graduate student at Boston University. Research on Type Ia supernovae, gravitational lensing and dark energy."
+    />
+    <meta name="theme-color" content="#0b0e19" />
+    <meta property="og:title" content="Xianzhe TZ Tang · Observational Cosmology" />
+    <meta
+      property="og:description"
+      content="Xianzhe TZ Tang (唐贤哲), astronomy graduate student at Boston University. Research on Type Ia supernovae, gravitational lensing and dark energy."
+    />
+    <link rel="icon" href="favicon.svg?v=a" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="fonts/fraunces-latin-full-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="fonts/fraunces-latin-full-italic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="site.js"></script>
+    <script defer src="lightcurve.js"></script>
+  </head>
+  <body class="home" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="wrap bar">
+        <a class="mark" href="index.html" aria-label="Xianzhe TZ Tang, home">
+          <img src="images/logo.svg" alt="" width="408" height="306" />
+        </a>
+        <button hidden type="button" id="menu" aria-expanded="false" aria-label="Menu" aria-controls="nav">
+          <svg
+            class="icon i-menu"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M2 7h20M2 16h20" /></svg
+          ><svg
+            class="icon i-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
+        <nav id="nav" aria-label="Main">
+          <a href="index.html" aria-current="page">Home</a><a href="#research">Research</a
+          ><a href="research.html">Publications</a><a href="code.html">Software</a
+          ><a href="cv.html"
+            ><svg
+              class="icon i-file"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M4.5 4v16a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8l-6-6h-7a2 2 0 0 0-2 2Zm9-2v6h6M8.5 12h7m-7 4h5"
+              /></svg
+            >CV</a
+          >
+        </nav>
+      </div>
     </header>
 
-    <main class="container">
-        <section class="content-card">
-            <h1>Home</h1>
-            <div class="profile-section">
-                <h2>Xianzhe Tang 'TZ'</h2>
-                <p><strong>Email:</strong> tztang [at] bu [dot] edu</p>
-
-                <p>Hi! I'm Xianzhe Tang ‘TZ’, currently a grad student in Astronomy at Boston University. I hold a
-                    Bachelor of Science in Physics (Honors) and Mathematics with minors in Astronomy and Statistics from
-                    State University of New York at Stony Brook.</p>
-
-                <p>I have a broad interest in Cosmology and data analysis. I am currently focused on the field of
-                    Astrophysics, especially in understanding the dynamics of the cosmos and the nature of Dark Energy
-                    and Dark Matter, with a particular emphasis on the Type Ia Supernovae cosmology and phenomena of
-                    gravitational lensing.</p>
-
-                <p>I’m a member of Rubin Observatory’s Dark Energy Science Collaboration (LSST-DESC). The code for my
-                    projects are all publicly available on <a href="https://github.com/trivialTZ"
-                        target="_blank">GitHub</a>.</p>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 Xianzhe Tang. All rights reserved.</p>
+    <main id="main">
+      <section class="intro" aria-labelledby="name">
+        <div class="sky" aria-hidden="true"></div>
+        <div class="galaxy">
+          <img
+            src="images/ngc4526.webp"
+            fetchpriority="high"
+            alt="Two-band Hubble view of the nucleus and dust disk of NGC 4526. SN 1994D is simulated to the lower left of the nucleus."
+            width="1440"
+            height="1440"
+          />
+          <canvas class="sn-light" width="144" height="144" aria-hidden="true"></canvas>
+          <a
+            class="source"
+            href="https://esahubble.org/images/opo9919i/"
+            aria-label="SN 1994D light curve and playback controls"
+            aria-controls="supernova"
+            data-inspect="supernova"
+          >
+            <span class="target"></span><span class="leader"></span
+            ><span
+              >SN 1994D
+              <svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg
+            ></span>
+          </a>
         </div>
-    </footer>
-</body>
+        <div class="wrap bio">
+          <div class="eyebrow">
+            <span lang="zh-Hans">唐贤哲</span><span class="rule"></span>Observational cosmology
+          </div>
+          <h1 id="name">Xianzhe <em>TZ</em> Tang</h1>
+          <p>
+            I’m a graduate student in astronomy at
+            <a
+              href="https://sites.bu.edu/cosmology/people/"
+              aria-label="Boston University Cosmology group members"
+              >Boston University</a
+            >.
+            <span class="focus"
+              >I use Type Ia supernovae and strong gravitational lensing to study how the universe
+              expands.</span
+            >
+          </p>
+          <div class="socials">
+            <a class="contact" href="mailto:tztang@bu.edu"
+              ><svg
+                class="icon i-mail"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="2" y="4" width="20" height="16" rx="3" />
+                <path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6" /></svg
+              >tztang@bu.edu</a
+            >
+            <a class="contact" href="https://github.com/trivialTZ"
+              ><svg
+                class="icon i-github"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  stroke="none"
+                  fill="currentColor"
+                  d="M12 .6A11.7 11.7 0 0 0 8.3 23.4c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8 0-.7 0-.7 1.2.1 1.8 1.3 1.8 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.4-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.2 11.2 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.7.3 2.9.2 3.2.7.8 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.1c0 .3.2.7.8.7A11.7 11.7 0 0 0 12 .6Z"
+                /></svg
+              >GitHub</a
+            >
+            <a class="contact" href="https://orcid.org/0009-0007-3185-7030"
+              ><svg
+                class="icon i-orcid"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="11" stroke-width="1.7" />
+                <circle cx="7.5" cy="6.9" r=".98" stroke="none" fill="currentColor" />
+                <path d="M7.5 10v7M11 7.5V17h2.6a4.75 4.75 0 0 0 0-9.5Z" /></svg
+              >ORCID</a
+            >
+          </div>
+        </div>
+        <div class="wrap sky-foot">
+          <a href="#research" class="down"
+            ><svg
+              class="icon i-arrow"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" />
+            </svg>
+            Explore research</a
+          >
+        </div>
+      </section>
+      <section class="wrap highlights" id="research">
+        <div class="section-head">
+          <h2>Selected research</h2>
+          <a class="text-link" href="research.html"
+            >All publications<svg
+              class="icon i-arrow"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+          ></a>
+        </div>
+        <div class="projects">
+          <article class="project">
+            <a class="project-cover" href="research.html#twilight"
+              ><img
+                width="800"
+                height="450"
+                src="images/rubin.jpg"
+                alt="Vera C. Rubin Observatory at sunset on Cerro Pachón"
+            /></a>
+            <p class="kicker">Type Ia supernovae</p>
+            <h3><a href="research.html#twilight">Supernovae at twilight</a></h3>
+            <p>
+              Nearby supernovae can saturate Rubin’s camera. In a simulated year of observations, exposures of
+              just one to five seconds at twilight added 230 nearby supernovae to our sample.
+            </p>
+            <div class="links">
+              <a class="text-link" href="research.html#twilight"
+                >Paper<svg
+                  class="icon i-arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 12h16m-7-7 7 7-7 7" /></svg></a
+              ><a class="text-link" href="https://github.com/trivialTZ/Lsst-Twilight-SNe"
+                >Code<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+            </div>
+          </article>
+          <article class="project">
+            <a class="project-cover" href="research.html#lensing"
+              ><img
+                width="800"
+                height="450"
+                src="images/ring.webp"
+                alt="Webb image of a distant spiral galaxy stretched into an Einstein ring"
+            /></a>
+            <p class="kicker">Strong lensing</p>
+            <h3><a href="research.html#lensing">What lies along the line of sight?</a></h3>
+            <p>
+              Matter between us and a distant galaxy bends its light. I model how that extra deflection
+              changes which strong lenses we detect and the expansion rate we infer.
+            </p>
+            <div class="links">
+              <a class="text-link" href="research.html#lensing"
+                >Paper<svg
+                  class="icon i-arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 12h16m-7-7 7 7-7 7" /></svg></a
+              ><a class="text-link" href="https://github.com/LSST-strong-lensing/slsim/pull/64"
+                >Code<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+            </div>
+          </article>
+          <article class="project">
+            <a class="project-cover" href="research.html#dark-energy"
+              ><img
+                width="800"
+                height="450"
+                src="images/field.webp"
+                alt="Galaxies at many different distances in Webb’s First Deep Field"
+            /></a>
+            <p class="kicker">Dark energy</p>
+            <h3><a href="research.html#dark-energy">Why do cosmic probes disagree?</a></h3>
+            <p>
+              Supernovae, galaxy clustering and the cosmic microwave background give different estimates of
+              the matter density. We tested whether evolving dark energy could link those differences.
+            </p>
+            <div class="links">
+              <a class="text-link" href="research.html#dark-energy"
+                >Paper<svg
+                  class="icon i-arrow"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 12h16m-7-7 7 7-7 7" /></svg></a
+              ><a class="text-link" href="https://github.com/trivialTZ/DM_DE_Signals_in_SNe_BAO_CMB"
+                >Code<svg
+                  class="icon i-out"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 19 19 5M6 5h13v13" /></svg
+              ></a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="work">
+        <div class="wrap tools">
+          <div>
+            <h2>Research software</h2>
+            <a class="text-link" href="code.html"
+              >All software<svg
+                class="icon i-arrow"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+            ></a>
+          </div>
+          <div class="tools-list">
+            <a href="https://trivialtz.github.io/tns-edp2-explorer/"
+              ><h3>TNS × EDP2 Explorer</h3>
+              <svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" />
+              </svg>
+              <p>Browse public transient light curves in the Rubin EDP2 footprint.</p></a
+            >
+            <a href="https://github.com/trivialTZ/hostsfh"
+              ><h3>hostsfh</h3>
+              <svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" />
+              </svg>
+              <p>Trace how uncertainty in star formation histories affects supernova delay times.</p></a
+            >
+            <a href="https://github.com/LSST-strong-lensing/slsim"
+              ><h3>SLSim</h3>
+              <svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" />
+              </svg>
+              <p>Simulate populations of strong gravitational lenses for sky surveys.</p></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <dialog id="supernova" aria-labelledby="sn-label">
+      <div class="viewer">
+        <button type="button" aria-label="Close" class="close">
+          <svg
+            class="icon i-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
 
+        <figure class="sn-photo">
+          <div class="sn-field">
+            <img
+              src="images/ngc4526.webp"
+              width="1440"
+              height="1440"
+              alt="NGC 4526 with a simulated SN 1994D below and to the left of its nucleus."
+            />
+            <canvas class="sn-light" width="144" height="144" aria-hidden="true"></canvas>
+          </div>
+        </figure>
+        <div class="sn-info">
+          <p class="kicker">Type Ia supernova &nbsp; · &nbsp; NGC 4526</p>
+          <h2 id="sn-label">SN 1994D</h2>
+          <p class="sn-copy">
+            The rate at which SN 1994D faded helps us estimate its intrinsic brightness and the distance to
+            its host galaxy.
+          </p>
+          <div class="sn-player" hidden role="group" aria-label="SN 1994D light curve simulation">
+            <div class="sn-top">
+              <span>B-band light curve</span>
+              <button class="sn-toggle" type="button" aria-label="Play light curve">
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                  <path class="play" d="M4 2.2v11.6L14 8z" />
+                  <path class="pause" d="M3.5 2.5H7v11H3.5zM9 2.5h3.5v11H9z" />
+                </svg>
+                <span class="play">Play</span><span class="pause">Pause</span>
+              </button>
+            </div>
+            <div class="sn-graph">
+              <svg viewBox="0 0 200 44" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="sn-fill" x2="0%" y2="100%">
+                    <stop stop-color="#bdcaff" stop-opacity=".26" />
+                    <stop offset="1" stop-color="#bdcaff" stop-opacity=".02" />
+                  </linearGradient>
+                  <clipPath id="sn-past"><rect width="0" height="44" /></clipPath>
+                </defs>
+                <path d="M0 39.5H200" vector-effect="non-scaling-stroke" stroke="#c7d2fe" opacity=".22" />
+                <path
+                  id="sn-line"
+                  fill="none"
+                  stroke="#959fbe"
+                  stroke-width="1.4"
+                  vector-effect="non-scaling-stroke"
+                  opacity=".84"
+                />
+                <g clip-path="url(#sn-past)">
+                  <path class="sn-area" fill="url(#sn-fill)" />
+                  <path
+                    class="sn-active"
+                    stroke="#d9e1ff"
+                    stroke-width="2"
+                    vector-effect="non-scaling-stroke"
+                    fill="none"
+                  />
+                </g>
+                <path
+                  class="sn-cursor"
+                  stroke="#eef0ff"
+                  opacity=".6"
+                  stroke-dasharray="3 3"
+                  vector-effect="non-scaling-stroke"
+                />
+              </svg>
+              <span class="sn-point"></span>
+              <input
+                type="range"
+                min="-11"
+                max="40"
+                step="0.1"
+                value="0"
+                aria-label="Days from B-band maximum"
+                title="Drag to change the day relative to peak brightness"
+              />
+            </div>
+            <div class="sn-axis" aria-hidden="true">
+              <span>−11</span><span style="left: 21.5686%">Peak</span><span style="left: 41.1765%">+10</span
+              ><span style="left: 60.7843%">+20</span><span style="left: 80.3922%">+30</span
+              ><span>+40 d</span>
+            </div>
+            <div class="sn-values" aria-hidden="true">
+              <span class="sn-phase"></span><span class="sn-mag"></span>
+            </div>
+          </div>
+          <p class="sn-note">
+            Drag the curve to replay 51 days of light from SN 1994D, simulated on a 2003 Hubble image.
+          </p>
+          <div class="links">
+            <a class="text-link" href="images/sn1994d.jpg" target="_blank" rel="noopener"
+              >1994 Hubble image<svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg
+            ></a>
+            <a class="text-link" href="credits.html#ngc4526"
+              >Data &amp; credits<svg
+                class="icon i-out"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 19 19 5M6 5h13v13" /></svg
+            ></a>
+          </div>
+        </div>
+      </div>
+    </dialog>
+    <footer>
+      <div class="wrap">
+        <div class="end">
+          <a href="index.html" class="signature">Xianzhe TZ Tang <span lang="zh-Hans">唐贤哲</span></a>
+          <div class="socials">
+            <a class="contact" href="mailto:tztang@bu.edu"
+              ><svg
+                class="icon i-mail"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="2" y="4" width="20" height="16" rx="3" />
+                <path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6" /></svg
+              >tztang@bu.edu</a
+            >
+            <a class="contact" href="https://github.com/trivialTZ"
+              ><svg
+                class="icon i-github"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  stroke="none"
+                  fill="currentColor"
+                  d="M12 .6A11.7 11.7 0 0 0 8.3 23.4c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8 0-.7 0-.7 1.2.1 1.8 1.3 1.8 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.4-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.2 11.2 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.7.3 2.9.2 3.2.7.8 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.1c0 .3.2.7.8.7A11.7 11.7 0 0 0 12 .6Z"
+                /></svg
+              >GitHub</a
+            >
+            <a class="contact" href="https://orcid.org/0009-0007-3185-7030"
+              ><svg
+                class="icon i-orcid"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="11" stroke-width="1.7" />
+                <circle cx="7.5" cy="6.9" r=".98" stroke="none" fill="currentColor" />
+                <path d="M7.5 10v7M11 7.5V17h2.6a4.75 4.75 0 0 0 0-9.5Z" /></svg
+              >ORCID</a
+            >
+          </div>
+        </div>
+        <div class="colophon">
+          <span>© 2026 Xianzhe TZ Tang</span><a href="credits.html">Image credits</a
+          ><a href="#top"
+            >Back to top
+            <svg
+              class="icon i-up"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 20V4m-7 7 7-7 7 7" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+  </body>
 </html>

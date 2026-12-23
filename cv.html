@@ -1,51 +1,302 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TZ's Homepage - CV</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-</head>
-
-<body>
-    <header>
-        <div class="container">
-            <nav>
-                <a href="index.html" class="logo">TZ's Homepage</a>
-                <ul class="nav-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="research.html">Research</a></li>
-                    <li><a href="code.html">Code</a></li>
-                    <li><a href="cv.html" class="active">CV</a></li>
-                </ul>
-            </nav>
-        </div>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Short CV · Xianzhe TZ Tang</title>
+    <meta
+      name="description"
+      content="Academic background, selected publications and software by Xianzhe TZ Tang at Boston University."
+    />
+    <meta name="theme-color" content="#0b0e19" />
+    <meta property="og:title" content="Short CV · Xianzhe TZ Tang" />
+    <meta
+      property="og:description"
+      content="Academic background, selected publications and software by Xianzhe TZ Tang at Boston University."
+    />
+    <link rel="icon" href="favicon.svg?v=a" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="fonts/fraunces-latin-full-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body class="inside" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="wrap bar">
+        <a class="mark" href="index.html" aria-label="Xianzhe TZ Tang, home">
+          <img src="images/logo.svg" alt="" width="408" height="306" />
+        </a>
+        <button hidden type="button" id="menu" aria-expanded="false" aria-label="Menu" aria-controls="nav">
+          <svg
+            class="icon i-menu"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M2 7h20M2 16h20" /></svg
+          ><svg
+            class="icon i-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="m5 5 14 14M5 19 19 5" />
+          </svg>
+        </button>
+        <nav id="nav" aria-label="Main">
+          <a href="index.html">Home</a><a href="index.html#research">Research</a
+          ><a href="research.html">Publications</a><a href="code.html">Software</a
+          ><a href="cv.html" aria-current="page"
+            ><svg
+              class="icon i-file"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M4.5 4v16a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V8l-6-6h-7a2 2 0 0 0-2 2Zm9-2v6h6M8.5 12h7m-7 4h5"
+              /></svg
+            >CV</a
+          >
+        </nav>
+      </div>
     </header>
-
-    <main class="container">
-        <section class="content-card">
-            <h1>Curriculum Vitae</h1>
-            <p>This page is currently under construction.</p>
-            <p>You can find my publications and related information at the links below:</p>
-            <p>
-                <a href="https://inspirehep.net/authors/2913371" target="_blank" class="button">InspireHEP Profile</a>
-            </p>
-            <p>
-                <a href="https://scixplorer.org/search?n=10&p=1&q=orcid%3A%220009-0007-3185-7030%22" target="_blank"
-                    class="button">SciXplorer (ORCID)</a>
-            </p>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 Xianzhe Tang. All rights reserved.</p>
+    <main class="wrap inner cv" id="main">
+      <div class="section-head">
+        <span class="kicker">Short curriculum vitae</span>
+        <button class="text-link" data-print type="button">
+          <svg
+            class="icon i-print"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M6 8V2h12v6M6 17H2V8h20v9h-4M6 14h12v8H6zM18 11h-1" />
+          </svg>
+          Print / Save PDF
+        </button>
+      </div>
+      <h1>Xianzhe TZ Tang <span lang="zh-Hans">唐贤哲</span></h1>
+      <p>Department of Astronomy · Boston University</p>
+      <div class="links">
+        <a class="contact" href="mailto:tztang@bu.edu"
+          ><svg
+            class="icon i-mail"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <rect x="2" y="4" width="20" height="16" rx="3" />
+            <path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6" /></svg
+          >tztang@bu.edu</a
+        ><a class="text-link" href="https://orcid.org/0009-0007-3185-7030"
+          >ORCID<svg
+            class="icon i-out"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M6 5h13v13" /></svg></a
+        ><a class="text-link" href="https://inspirehep.net/authors/2913371"
+          >INSPIRE<svg
+            class="icon i-out"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M6 5h13v13" /></svg></a
+        ><a class="text-link" href="https://github.com/trivialTZ"
+          >GitHub<svg
+            class="icon i-out"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M5 19 19 5M6 5h13v13" /></svg
+        ></a>
+      </div>
+      <section class="cv-row">
+        <h2>Education</h2>
+        <div>
+          <h3>Boston University</h3>
+          <p>
+            Graduate student in Astronomy · <a href="https://sites.bu.edu/cosmology/people/">BU Cosmology</a>
+          </p>
+          <h3>Stony Brook University</h3>
+          <p>B.S. in Physics (Honors) and Mathematics<br />Minors in Astronomy and Statistics</p>
         </div>
+      </section>
+      <section class="cv-row">
+        <h2>Research</h2>
+        <div>
+          <p>Type Ia supernova cosmology, strong gravitational lensing, dark energy and survey design.</p>
+          <p>Member of the LSST Dark Energy Science Collaboration (DESC).</p>
+        </div>
+      </section>
+      <section class="cv-row">
+        <h2>Selected papers</h2>
+        <div>
+          <ol>
+            <li>
+              <a href="https://arxiv.org/abs/2611.25317"
+                >Design and Forecasts for a Rubin Twilight Program for Nearby Type Ia Supernovae</a
+              >
+              <p>Xianzhe TZ Tang, Dillon Brout, Christopher W. Stubbs et al. (2026). Preprint.</p>
+            </li>
+            <li>
+              <a href="https://arxiv.org/abs/2506.04201"
+                >Analyzing line-of-sight selection biases in galaxy-scale strong lensing with external
+                convergence and shear</a
+              >
+              <p>Xianzhe TZ Tang, Simon Birrer, Anowar J. Shajib et al. (2025). JCAP 10, 043.</p>
+            </li>
+            <li>
+              <a href="https://arxiv.org/abs/2412.04430"
+                >Uniting the Observed Dynamical Dark Energy Preference with the Discrepancies in Ω<sub>m</sub>
+                and H<sub>0</sub> across Cosmological Probes</a
+              >
+              <p>Xianzhe TZ Tang, Dillon Brout, Tanvi Karwal et al. (2025). ApJL 983, L27.</p>
+            </li>
+          </ol>
+          <a class="text-link" href="research.html"
+            >All publications<svg
+              class="icon i-arrow"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 12h16m-7-7 7 7-7 7" /></svg
+          ></a>
+        </div>
+      </section>
+      <section class="cv-row">
+        <h2>Software</h2>
+        <div>
+          <p>
+            <a href="https://github.com/trivialTZ/Lsst-Twilight-SNe">LSST Twilight Supernova Planner</a> ·
+            <a href="https://trivialtz.github.io/tns-edp2-explorer/">TNS × EDP2 Explorer</a> ·
+            <a href="https://github.com/LSST-strong-lensing/slsim/pull/64">SLSim contributor</a> ·
+            <a href="https://github.com/trivialTZ/hostsfh">hostsfh</a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <div class="end">
+          <a href="index.html" class="signature">Xianzhe TZ Tang <span lang="zh-Hans">唐贤哲</span></a>
+          <div class="socials">
+            <a class="contact" href="mailto:tztang@bu.edu"
+              ><svg
+                class="icon i-mail"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="2" y="4" width="20" height="16" rx="3" />
+                <path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6" /></svg
+              >tztang@bu.edu</a
+            >
+            <a class="contact" href="https://github.com/trivialTZ"
+              ><svg
+                class="icon i-github"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  stroke="none"
+                  fill="currentColor"
+                  d="M12 .6A11.7 11.7 0 0 0 8.3 23.4c.6.1.8-.3.8-.6v-2.3c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8 0-.7 0-.7 1.2.1 1.8 1.3 1.8 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.7.4-1.2.7-1.5-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.4-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.2 11.2 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.7 1.7.3 2.9.2 3.2.7.8 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.1c0 .3.2.7.8.7A11.7 11.7 0 0 0 12 .6Z"
+                /></svg
+              >GitHub</a
+            >
+            <a class="contact" href="https://orcid.org/0009-0007-3185-7030"
+              ><svg
+                class="icon i-orcid"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="11" stroke-width="1.7" />
+                <circle cx="7.5" cy="6.9" r=".98" stroke="none" fill="currentColor" />
+                <path d="M7.5 10v7M11 7.5V17h2.6a4.75 4.75 0 0 0 0-9.5Z" /></svg
+              >ORCID</a
+            >
+          </div>
+        </div>
+        <div class="colophon">
+          <span>© 2026 Xianzhe TZ Tang</span><a href="credits.html">Image credits</a
+          ><a href="#top"
+            >Back to top
+            <svg
+              class="icon i-up"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 20V4m-7 7 7-7 7 7" /></svg
+          ></a>
+        </div>
+      </div>
     </footer>
-</body>
-
+  </body>
 </html>
