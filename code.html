@@ -8,7 +8,7 @@
       name="description"
       content="Open research software, survey planning and observing tools by Xianzhe TZ Tang."
     />
-    <meta name="theme-color" content="#0b0e19" />
+    <meta name="theme-color" content="#ffffff" />
     <meta property="og:title" content="Software · Xianzhe TZ Tang" />
     <meta
       property="og:description"
@@ -22,8 +22,8 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="styles.css" />
-    <script defer src="site.js"></script>
+    <link rel="stylesheet" href="styles.css?v=paper2" />
+    <script defer src="site.js?v=paper"></script>
   </head>
   <body class="inside" id="top">
     <a class="skip" href="#main">Skip to content</a>
@@ -81,6 +81,10 @@
     </header>
     <main class="wrap inner" id="main">
       <h1>Software</h1>
+      <p class="inner-intro">
+        I build tools for planning observations, working with supernova light curves and testing cosmological
+        models. I also contribute to SLSim, a collaboration to simulate strong lenses.
+      </p>
       <div class="lead">
         <a class="text-link" href="https://github.com/trivialTZ"
           >GitHub · trivialTZ<svg
@@ -96,14 +100,14 @@
             <path d="M5 19 19 5M6 5h13v13" /></svg
         ></a>
       </div>
-      <article class="entry software">
+      <article class="entry software" id="tns">
         <div class="kicker">Transients</div>
         <div>
           <h3><a href="https://github.com/trivialTZ/tns-edp2-explorer">TNS × EDP2 Explorer</a></h3>
           <p>
-            Explore public light curves, images and spectra for transients reported to the Transient Name
-            Server in the Rubin EDP2 footprint. Access to the Rubin candidate sample is restricted to data
-            rights holders.
+            Explore public light curves, images and spectra for transients reported to the Transient Name Server
+            in the Rubin EDP2 footprint. Access to the Rubin candidate sample is restricted to data rights
+            holders.
           </p>
           <div class="links">
             <a class="text-link" href="https://github.com/trivialTZ/tns-edp2-explorer"
@@ -134,7 +138,7 @@
           </div>
         </div>
       </article>
-      <article class="entry software">
+      <article class="entry software" id="twilight">
         <div class="kicker">Survey design</div>
         <div>
           <h3>
@@ -173,7 +177,7 @@
           </div>
         </div>
       </article>
-      <article class="entry software">
+      <article class="entry software" id="hostsfh">
         <div class="kicker">Stellar populations</div>
         <div>
           <h3><a href="https://github.com/trivialTZ/hostsfh">hostsfh</a></h3>
@@ -198,13 +202,13 @@
           </div>
         </div>
       </article>
-      <article class="entry software">
+      <article class="entry software" id="slsim">
         <div class="kicker">Strong lensing</div>
         <div>
           <h3><a href="https://github.com/LSST-strong-lensing/slsim">SLSim</a></h3>
           <p>
-            I contributed to simulations of galaxy–galaxy lenses and modeled how matter along the line of
-            sight changes lensing through external convergence and shear.
+            I contributed to simulations of galaxy–galaxy lenses and modeled how matter along the line of sight
+            changes lensing through external convergence and shear.
           </p>
           <div class="links">
             <a class="text-link" href="https://github.com/LSST-strong-lensing/slsim"
@@ -261,7 +265,7 @@
           </details>
         </div>
       </article>
-      <article class="entry software">
+      <article class="entry software" id="models">
         <div class="kicker">Cosmology</div>
         <div>
           <h3>
@@ -302,7 +306,7 @@
           </div>
         </div>
       </article>
-      <article class="entry software">
+      <article class="entry software" id="transit">
         <div class="kicker">Observing</div>
         <div>
           <h3><a href="https://github.com/trivialTZ/findAvailableTransit">Find Available Transit</a></h3>
@@ -396,7 +400,7 @@
           </div>
         </div>
         <div class="colophon">
-          <span>© 2026 Xianzhe TZ Tang</span><a href="credits.html">Image credits</a
+          <span>© 2026 Xianzhe TZ Tang</span><a href="credits.html">Science &amp; credits</a
           ><a href="#top"
             >Back to top
             <svg

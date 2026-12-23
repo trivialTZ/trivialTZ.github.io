@@ -10,7 +10,7 @@
     13.191, 13.34, 13.496, 13.651, 13.792, 13.921, 14.046, 14.165, 14.253, 14.317, 14.39, 14.47, 14.551,
     14.634, 14.712, 14.768, 14.806, 14.839, 14.872, 14.904, 14.937, 14.97, 15.001, 15.039, 15.087, 15.131,
   ];
-  const intro = document.querySelector(".intro");
+  const intro = document.querySelector(".sn-stage");
   const dialog = document.querySelector("#supernova");
   const player = dialog.querySelector(".sn-player");
   const preview = dialog.querySelector(".sn-light").getContext("2d");

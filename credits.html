@@ -3,11 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Image credits · Xianzhe TZ Tang</title>
-    <meta name="description" content="Credits for the images on Xianzhe TZ Tang’s homepage." />
-    <meta name="theme-color" content="#0b0e19" />
-    <meta property="og:title" content="Image credits · Xianzhe TZ Tang" />
-    <meta property="og:description" content="Credits for the images on Xianzhe TZ Tang’s homepage." />
+    <title>Science &amp; credits · Xianzhe TZ Tang</title>
+    <meta name="description" content="Models, data and image credits for Xianzhe TZ Tang’s homepage." />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:title" content="Science &amp; credits · Xianzhe TZ Tang" />
+    <meta property="og:description" content="Models, data and image credits for Xianzhe TZ Tang’s homepage." />
     <link rel="icon" href="favicon.svg?v=a" type="image/svg+xml" />
     <link
       rel="preload"
@@ -16,8 +16,8 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="styles.css" />
-    <script defer src="site.js"></script>
+    <link rel="stylesheet" href="styles.css?v=paper2" />
+    <script defer src="site.js?v=paper"></script>
   </head>
   <body class="inside" id="top">
     <a class="skip" href="#main">Skip to content</a>
@@ -74,18 +74,160 @@
       </div>
     </header>
     <main class="wrap inner" id="main">
-      <h1>Image credits</h1>
+      <h1>Science &amp; credits</h1>
       <div class="lead">
-        The homepage combines two Hubble observations taken nine years apart. Select the changing point of
-        light below the galaxy to open the playback controls and find the original 1994 image.
+        The <a href="index.html#research">expansion history</a> and lens use simplified models. Supernova counts
+        and matter density estimates come from our papers. The view of SN 1994D combines two Hubble observations
+        taken nine years apart.
       </div>
+      <article class="entry" id="expansion">
+        <div class="kicker">Expansion history</div>
+        <div>
+          <h3>One patch of space over time</h3>
+          <p>
+            In both models the timeline runs linearly in cosmic time from <i>z</i> = 3 to today, a span of about
+            11.6 billion years. The sphere frames a fixed comoving region within a larger universe. Its physical
+            radius grows fourfold with the scale factor <i>a</i> = 1/(1 + <i>z</i>). The camera pulls back
+            partway as the region expands. Its distance scales as <i>a</i><sup>2/3</sup>. The grid marks the
+            selected region. The outer ring is a visual guide to the viewing angle.
+          </p>
+          <p>
+            Both models assume flat space and neglect radiation. Matter clusters while dark energy stays smooth.
+            Its equation of state is <i>w</i>(<i>a</i>) = <i>w</i><sub>0</sub> + <i>w</i><sub>a</sub>(1 −
+            <i>a</i>). We use the simulation inputs from
+            <a href="https://arxiv.org/html/2412.04430v2#S3.T2">Tang et al. (2025), ApJL 983, L27, Table 2</a>.
+            The values of (Ω<sub>m,0</sub>, <i>H</i><sub>0</sub>, <i>w</i><sub>0</sub>, <i>w</i><sub>a</sub>)
+            are (0.310, 68, −1, 0) for constant dark energy and (0.316, 67.24, −0.727, −1.05) for evolving dark
+            energy. Today’s expansion rate <i>H</i><sub>0</sub> is in km s⁻¹ Mpc⁻¹.
+          </p>
+          <p>
+            The gold mark on the timeline identifies when the expansion starts accelerating. In these models,
+            the <a href="https://arxiv.org/pdf/1204.5493#page=3">acceleration equation</a> gives 1 +
+            3<i>w</i>(<i>a</i>) Ω<sub>de</sub>(<i>a</i>) = 0 at the transition. The mark moves when you switch
+            models. The two sets of inputs also differ in Ω<sub>m,0</sub> and <i>H</i><sub>0</sub>.
+          </p>
+          <p>
+            For this illustration we also assume Ω<sub>b,0</sub> = 0.049 and σ<sub>8,0</sub> = 0.80 in both
+            models. Each density fraction refers to the critical density at that epoch. We solve for the linear
+            growth factor <i>D</i> in general relativity, setting <i>D</i>(1) = 1. This gives <i>f</i>σ₈ = σ<sub
+              >8,0</sub
+            >
+            d<i>D</i>/d ln <i>a</i> independently of the particle tracks.
+          </p>
+          <p>
+            Two particle-mesh simulations start from the same idealized density field. Each follows 128³
+            particles under gravity in a periodic box. The animation samples 57,344 tracks from each run. The
+            box size and initial fluctuation amplitude are illustrative. Color, brightness and point size help
+            show depth and structure.
+          </p>
+        </div>
+      </article>
+      <article class="entry" id="ensemble">
+        <div class="kicker">Dark energy</div>
+        <div>
+          <h3>From simulated universes to ΛCDM fits</h3>
+          <p>
+            The <a href="index.html#ensemble">animation</a> uses the public fits behind
+            <a href="https://arxiv.org/html/2412.04430v2#S3.SS2">Tang et al. (2025), §III.2 and Figure 3</a>.
+            Each point shows the dark energy parameters in w(a) = w₀ + wₐ(1 − a), where a is the scale factor.
+            The cross marks ΛCDM at (−1, 0). Each draw from the DES24 posterior also has its own input Ωₘ and
+            H₀. The order follows the data file and has no time meaning.
+          </p>
+          <p>
+            For each simulated universe, we fit flat ΛCDM to each probe separately. The fine lines show a
+            selection of individual Gaussian approximations, centered at the best fits with widths from the
+            likelihood curvature. The bold curve sums those Gaussians for one probe across the draws so far.
+            Each curve is scaled to its own peak. The numbers give the peak positions. Uncalibrated supernova
+            distances alone do not fix H₀.
+          </p>
+          <p>
+            The counter covers all 5,970 draws with fitted matter densities. The scatter plot zooms in on the
+            central region. Draws outside it still contribute to the curves. As in the
+            <a
+              href="https://github.com/trivialTZ/DM_DE_Signals_in_SNe_BAO_CMB/blob/5c2c0e95fe38ee24d29f0728abc929d908b17a29/_Figure3.ipynb"
+              >Figure 3 notebook</a
+            >, each sum uses the available finite fit and uncertainty pairs for that probe. The final Ωₘ curves
+            include 5,874 supernova, 5,970 BAO and 5,969 CMB fits. The H₀ curves include 5,970 BAO and 5,969 CMB
+            fits. The slider speeds up as the sample grows. The estimates below come from a separate comparison.
+          </p>
+        </div>
+      </article>
+      <article class="entry" id="probes">
+        <div class="kicker">Dark energy</div>
+        <div>
+          <h3>Three estimates of the matter density</h3>
+          <p>
+            Each point and error bar shows the matter density parameter Ω<sub>m</sub> and its uncertainty from a
+            separate flat ΛCDM fit. Observations come from DES-SN5YR supernovae, DESI Year 1 baryon acoustic
+            oscillations and the Planck 2018 cosmic microwave background.
+          </p>
+          <p>
+            The mock observations use the two <a href="#expansion">expansion histories</a> above. The estimates
+            and uncertainties for all three datasets come from
+            <a href="https://arxiv.org/html/2412.04430v2#S3.T2">Tang et al. (2025), Table 2, rows 1–3</a>.
+          </p>
+        </div>
+      </article>
+      <article class="entry" id="lens-model">
+        <div class="kicker">Strong lensing</div>
+        <div>
+          <h3>Which image pairs pass the cut?</h3>
+          <p>
+            The illustration uses a singular isothermal sphere with Einstein radius <i>b</i> = 0.49″. Uniform
+            external convergence κ ranges from −0.06 to +0.12. The two images pass the selection cut when their
+            separation Δθ = 2<i>b</i>/(1 − κ) reaches 1″. Centering the source behind the lens produces an
+            Einstein ring with that diameter. The 1″ cut in the illustration applies only to pairs of images.
+          </p>
+          <p>
+            The synthetic galaxies illustrate this simplified model. In our separate
+            <a href="https://arxiv.org/html/2506.04201v1#S3.SS5">SLSim study (Tang et al. 2025, §3.5)</a>,
+            ignoring external convergence entirely biased <i>H</i><sub>0</sub> high by 1.02% on average for
+            lensed active galactic nuclei. Omitting only the nonlinear correction shifted the mean by about
+            0.1%.
+          </p>
+        </div>
+      </article>
+      <article class="entry" id="forecast">
+        <div class="kicker">Survey forecast</div>
+        <div>
+          <h3>Nearby supernovae at twilight</h3>
+          <p>
+            We simulated one year of Rubin’s Wide-Fast-Deep survey with and without 1–5 second twilight
+            follow-up. The usable Type Ia sample grew from 149 to 358 below <i>z</i> = 0.06, from 368 to 643
+            below 0.08, and from 751 to 1,055 below 0.10. These redshift cuts are cumulative.
+          </p>
+          <p>
+            When we included more distant samples, twilight visits reduced the forecast statistical uncertainty
+            on <i>w</i><sub>a</sub> by 10%. See
+            <a href="https://arxiv.org/abs/2611.25317">Tang et al. (2026), abstract</a> and
+            <a href="https://arxiv.org/pdf/2611.25317#page=6">Table 1</a>.
+          </p>
+        </div>
+      </article>
+      <article class="entry" id="structure">
+        <div class="kicker">Structure growth</div>
+        <div>
+          <h3>A numerical sketch of the cosmic web</h3>
+          <p>
+            This illustration follows 128³ equal-mass particles in a periodic volume with a flat background and
+            Ω<sub>m</sub> = 0.31. The particles start from a Gaussian density field with an idealized power
+            spectrum. A particle-mesh solver evolves them under gravity in 22 steps from <i>a</i> = 0.045 to 1.
+          </p>
+          <p>
+            The viewer renders 113,762 tracers from a slice through the final snapshot. Moving across the image
+            changes the viewing angle. Color and brightness emphasize density and depth. The volume has
+            arbitrary length units and contains no survey data. The image shows positions only and cannot be
+            used to estimate <i>f</i>σ₈.
+          </p>
+        </div>
+      </article>
       <article class="entry credit" id="ngc4526">
         <img src="images/ngc4526.webp" alt="Dust lanes across the central disk of NGC 4526." />
         <div>
           <h3>NGC 4526 · Hubble ACS/WFC</h3>
           <p>
-            Hubble imaged NGC 4526 on July 12, 2003 (program 9401, visit 08). The homepage shows the central
-            36 arcseconds. It maps
+            Hubble imaged NGC 4526 on July 12, 2003 (program 9401, visit 08). The homepage shows the central 36
+            arcseconds. It maps
             <a href="https://hla.stsci.edu/cgi-bin/display?image=hst_9401_08_acs_wfc_f475w">F475W</a> to blue
             and <a href="https://hla.stsci.edu/cgi-bin/display?image=hst_9401_08_acs_wfc_f850lp">F850LP</a>
             to red, with enhanced contrast to reveal the dust lanes.
@@ -137,8 +279,7 @@
           <p>
             The line shows relative flux from day −11 to day +40. The readout gives the fitted apparent
             magnitude. Four days pass per second. The animation scales the supernova’s background-subtracted
-            F555W profile by the fitted B-band flux. The colors and glow are illustrative. The surrounding
-            page background includes decorative stars.
+            F555W profile by the fitted B-band flux. The colors and glow are illustrative.
           </p>
           <p>
             Photometry from the Sternberg Astronomical Institute Supernova Light Curve Catalogue via the
@@ -212,8 +353,8 @@
         </div>
       </article>
       <p class="credits-note">
-        The research figures come from my work on cosmological probes, line-of-sight effects and SLSim. The
-        site uses <a href="fonts/LICENSE-fraunces.txt">Fraunces</a>,
+        The research figures come from my work on cosmological probes, line-of-sight effects and SLSim. The site
+        uses <a href="fonts/LICENSE-fraunces.txt">Fraunces</a>,
         <a href="fonts/LICENSE-newsreader.txt">Newsreader</a> and
         <a href="fonts/LICENSE-dm-sans.txt">DM Sans</a> under the SIL Open Font License.
       </p>
@@ -275,7 +416,7 @@
           </div>
         </div>
         <div class="colophon">
-          <span>© 2026 Xianzhe TZ Tang</span><a href="credits.html">Image credits</a
+          <span>© 2026 Xianzhe TZ Tang</span><a href="credits.html">Science &amp; credits</a
           ><a href="#top"
             >Back to top
             <svg
