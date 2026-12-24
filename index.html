@@ -22,8 +22,8 @@
     <script defer src="lightcurve.js"></script>
     <script defer src="lens.js?v=black"></script>
     <script defer src="history.js"></script>
-    <script defer src="images/fits-data.js"></script>
-    <script defer src="fits.js"></script>
+    <script defer src="images/fits-data.js?v=weighted1"></script>
+    <script defer src="fits.js?v=weighted1"></script>
     <script defer src="background.js"></script>
     <script defer src="field.js?v=paper"></script>
     <script defer src="universe.js?v=paper"></script>
@@ -305,7 +305,7 @@
                     />
                   </svg>
                 </button>
-                <input type="range" min="0" step="1" aria-label="Number of simulated universes" />
+                <input type="range" min="0" step="1" aria-label="Number of posterior draws" />
                 <span class="fit-count"></span>
               </div>
               <div class="switch fit-quantity" role="group" aria-label="Quantity inferred under ΛCDM">
@@ -315,9 +315,9 @@
             </div>
             <figcaption>
               <span
-                >Each dot represents a simulated universe drawn from the DES24 analysis.
+                >Each dot is a draw from the DES24 posterior. We recomputed the fits for this animation.
                 <span class="fit-explain"
-                  >Each colored curve combines fits to one probe. The numbers mark the peaks.</span
+                  >Each curve combines fits to one probe. The numbers mark the peaks.</span
                 ></span
               >
               <a href="credits.html#ensemble">How the curves are made</a>
@@ -349,7 +349,7 @@
                 >
                   <path d="M4 12h16m-7-7 7 7-7 7" /></svg
               ></a>
-              <a class="text-link" href="https://github.com/trivialTZ/DM_DE_Signals_in_SNe_BAO_CMB"
+              <a class="text-link" href="https://github.com/trivialTZ/DM_DE_Signals_in_SNe_BAO_CMB/tree/c2d40fedef5beaf1379f9e325b9cd03159db8d97/refit"
                 >Analysis code
                 <svg
                   class="icon i-out"
@@ -367,7 +367,7 @@
           </div>
           <figure class="cosmology">
             <h3>Three estimates of <i>Ω</i><sub>m</sub></h3>
-            <p>Compare two simulated universes with the observations.</p>
+            <p>Compare two simulations with the observations in Table 2 of our Letter.</p>
             <div class="switch mock" role="group" aria-label="Dataset used for the separate fits" hidden>
               <button type="button" aria-pressed="false">Constant <span>dark energy</span></button>
               <button type="button" aria-pressed="true">Evolving <span>dark energy</span></button>

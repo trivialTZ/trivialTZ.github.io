@@ -1,10 +1,9 @@
-// Fig. 3, Tang et al. 2025. The rendered lines use cumulative sums of the
-// published Gaussian fits. Only the axes and display coordinates are rounded.
+// Weighted refit of the Figure 3 experiment. See credits.html#ensemble.
 (() => {
   "use strict";
   const data = window.probeFits;
   if (!data) return;
-  const { counts, points, modes, examples } = data;
+  const { counts, points, modes, examples, domains } = data;
   const last = counts.length - 1;
   const ink = "#1d1d1f",
     muted = "#555a64",
@@ -82,22 +81,21 @@
       ctx.rect(a, b, c - a, d - b);
       ctx.clip();
     }
-    const left = small ? 50 : 65 * factor;
+    const left = small ? 57 : 68 * factor;
     const right = small ? w - 15 : w * 0.393;
     const top = small ? 40 : 53 * factor;
     const bottom = small ? h * 0.5 - 70 : h - 103 * factor;
-    const x = (v) => left + (right - left) * (v + 1.2);
-    const y = (v) => top + ((bottom - top) * (0.5 - v)) / 4.5;
-    const lit = Math.min(0.94, 0.13 + 0.92 / Math.pow(n / 4 + 0.6, 0.37));
+    const x = (v) => left + ((right - left) * (v + 1.1)) / 0.7;
+    const y = (v) => top + ((bottom - top) * (0.4 - v)) / 3;
+    const lit = Math.min(0.94, 0.068 + 0.97 / Math.pow(n / 4 + 0.6, 0.38));
     text("Simulated universes", left, small ? 15 : 19 * factor, style(title, 465, true), ink, "left");
-    for (const v of [-1.2, -1, -0.8, -0.6, -0.4, -0.2]) {
-      if (small && w < 360 && v === -1.2) continue;
+    for (const v of [-1, -0.8, -0.6, -0.4]) {
       line(x(v), top, x(v), bottom);
       text(v.toFixed(1).replace("-", "−"), x(v), bottom + tick * 1.45, style(tick), muted);
     }
-    for (const a of [0, -1, -2, -3, -4]) {
+    for (const a of [0, -0.5, -1, -1.5, -2, -2.5]) {
       line(left, y(a), right, y(a));
-      text(String(a).replace("-", "−"), left - 11, y(a), style(tick), muted, "right");
+      text(String(a).replace("-", "−"), left - 8, y(a), style(tick), muted, "right");
     }
     text("Dark energy today, w₀", (left + right) / 2, bottom + tick * 3.55, style(label, 550));
     text(
@@ -110,7 +108,7 @@
       -Math.PI / 2,
     );
     clip(left, top, right, bottom);
-    const radius = small ? 1.75 : 2.12 * factor;
+    const radius = small ? 1.36 : 1.72 * factor;
     for (let j = 0; j < n; j++) {
       const [a, b] = points[j];
       ctx.globalAlpha = lit;
@@ -138,10 +136,10 @@
     const name = style(tick, 625);
     ctx.font = name;
     const tw = ctx.measureText("ΛCDM").width;
-    const tagX = small ? rx + 11 : rx - 12 - tw;
+    const tagX = rx + 10, tagY = ry - 0.74 * tick;
     ctx.fillStyle = "#ffffffed";
-    ctx.fillRect(tagX - 2, ry - tick * 0.7, tw + 4, tick * 1.45);
-    text("ΛCDM", tagX, ry, name, ink, "left");
+    ctx.fillRect(tagX - 2, tagY - tick * 0.7, tw + 4, tick * 1.45);
+    text("ΛCDM", tagX, tagY, name, ink, "left");
     if (!small) {
       const ax = w * 0.443;
       line(ax - 17, h * 0.44, ax + 17, h * 0.44, "#838995", 1.4);
@@ -154,11 +152,10 @@
       x1 = small ? right : w - 22 * factor;
     const y0 = small ? h * 0.5 + 39 : top,
       y1 = small ? h - 94 : bottom;
-    const start = mode ? 60 : 0.2,
-      end = mode ? 78.5 : 0.45;
+    const [start, end] = domains[mode];
     const xx = (t) => x0 + ((x1 - x0) * (t - start)) / (end - start);
     const yy = (p) => y1 - (y1 - y0) * p;
-    const xs = mode ? [60, 64, 68, 72, 76] : [0.2, 0.25, 0.3, 0.35, 0.4, 0.45];
+    const xs = mode ? [62, 64, 66, 68, 70, 72] : [0.2, 0.25, 0.3, 0.35, 0.4, 0.45];
     text("Separate ΛCDM fits", x0, y0 - top + (small ? 15 : 19 * factor), style(title, 465, true), ink, "left");
     for (const v of xs) {
       line(xx(v), y0, xx(v), y1);
@@ -291,7 +288,7 @@
   function paint() {
     const names = draw(chart, index, mode);
     const count = counts[index].toLocaleString("en-US");
-    const value = count + (index === 0 ? " universe" : " universes");
+    const value = count + (index === 0 ? " draw" : " draws");
     readout.textContent = value;
     range.value = index;
     range.setAttribute("aria-valuetext", value);
@@ -299,7 +296,7 @@
     chart.setAttribute(
       "aria-label",
       value +
-        " drawn from DES24. Peaks of the separate ΛCDM " +
+        " from the weighted DES24 chain. Recomputed peaks of the separate ΛCDM " +
         (mode ? "Hubble constant fits in kilometres per second per megaparsec. " : "matter density fits. ") +
         names +
         ".",
@@ -377,7 +374,7 @@
       tabs.forEach((button, j) => button.setAttribute("aria-pressed", String(i === j)));
       explain.textContent = i
         ? "Without an external distance calibration, these supernovae cannot determine H₀."
-        : "Each colored curve combines fits to one probe. The numbers mark the peaks.";
+        : "Each curve combines fits to one probe. The numbers mark the peaks.";
       paint();
     }),
   );
