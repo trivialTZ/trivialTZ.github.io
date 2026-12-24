@@ -11,6 +11,7 @@ Static site for GitHub Pages. Serve this directory locally with `python3 -m http
 - Keep image attributions in `credits.html` and the font license files in `fonts/`. The supernova marker in `styles.css` is positioned relative to the 2003 Hubble composite.
 - The header and favicon use the same monogram in `images/logo.svg` and `favicon.svg`. CSS displays the logo in black on the white header. Its strokes are 32 units wide. The diagonal crossing divides the 274-unit distance between the horizontal centerlines at 38.2%.
 - Shared styling is in `styles.css`. `site.js` handles the mobile menu, image viewer and print button.
+- Keep `sitemap.xml` and its plain-text fallback `sitemap.txt` in sync when adding or moving a page. List each canonical URL once. Use the root URL for Home and omit fragment links and the Google verification file.
 
 The original paths `index.html`, `research.html`, `code.html` and `cv.html` are preserved. The root of this folder is the publishing root. All local asset links are relative.
 
