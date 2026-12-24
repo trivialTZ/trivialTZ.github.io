@@ -3,11 +3,22 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Science &amp; credits · Xianzhe TZ Tang</title>
-    <meta name="description" content="Models, data and image credits for Xianzhe TZ Tang’s homepage." />
+    <title>Science &amp; credits · Xianzhe Tang</title>
+    <meta name="description" content="The data, models and images behind Xianzhe Tang’s interactive illustrations of cosmic expansion, gravitational lensing and supernova SN 1994D." />
     <meta name="theme-color" content="#ffffff" />
-    <meta property="og:title" content="Science &amp; credits · Xianzhe TZ Tang" />
-    <meta property="og:description" content="Models, data and image credits for Xianzhe TZ Tang’s homepage." />
+    <link rel="canonical" href="https://trivialtz.github.io/credits.html" />
+    <meta property="og:site_name" content="Xianzhe Tang" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://trivialtz.github.io/credits.html" />
+    <meta property="og:title" content="Science &amp; credits · Xianzhe Tang" />
+    <meta property="og:description" content="The data, models and images behind Xianzhe Tang’s interactive illustrations of cosmic expansion, gravitational lensing and supernova SN 1994D." />
+    <meta property="og:image" content="https://trivialtz.github.io/images/sn1994d.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="1280" />
+    <meta property="og:image:alt" content="Hubble Space Telescope view of supernova SN 1994D in the galaxy NGC 4526." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image:alt" content="Hubble Space Telescope view of supernova SN 1994D in the galaxy NGC 4526." />
     <link rel="icon" href="favicon.svg?v=a" type="image/svg+xml" />
     <link
       rel="preload"
@@ -16,14 +27,14 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="styles.css?v=paper2" />
+    <link rel="stylesheet" href="styles.css?v=math1" />
     <script defer src="site.js?v=paper"></script>
   </head>
   <body class="inside" id="top">
     <a class="skip" href="#main">Skip to content</a>
     <header class="masthead">
       <div class="wrap bar">
-        <a class="mark" href="index.html" aria-label="Xianzhe TZ Tang, home">
+        <a class="mark" href="./" aria-label="Xianzhe TZ Tang, home">
           <img src="images/logo.svg" alt="" width="408" height="306" />
         </a>
         <button hidden type="button" id="menu" aria-expanded="false" aria-label="Menu" aria-controls="nav">
@@ -52,7 +63,7 @@
           </svg>
         </button>
         <nav id="nav" aria-label="Main">
-          <a href="index.html">Home</a><a href="index.html#research">Research</a
+          <a href="./">Home</a><a href="./#research">Research</a
           ><a href="research.html">Publications</a><a href="code.html">Software</a
           ><a href="cv.html"
             ><svg
@@ -76,7 +87,7 @@
     <main class="wrap inner" id="main">
       <h1>Science &amp; credits</h1>
       <div class="lead">
-        The <a href="index.html#research">expansion history</a> and lens use simplified models. Supernova counts
+        The <a href="./#research">expansion history</a> and lens use simplified models. Supernova counts
         and matter density estimates come from our papers. The view of SN 1994D combines two Hubble observations
         taken nine years apart.
       </div>
@@ -96,20 +107,22 @@
             Its equation of state is <i>w</i>(<i>a</i>) = <i>w</i><sub>0</sub> + <i>w</i><sub>a</sub>(1 −
             <i>a</i>). We use the simulation inputs from
             <a href="https://arxiv.org/html/2412.04430v2#S3.T2">Tang et al. (2025), ApJL 983, L27, Table 2</a>.
-            The values of (Ω<sub>m,0</sub>, <i>H</i><sub>0</sub>, <i>w</i><sub>0</sub>, <i>w</i><sub>a</sub>)
+            The values of (Ω<sub>m,0</sub>, <span class="math"><i>H</i><sub>0</sub></span>, <i>w</i><sub>0</sub>, <i>w</i><sub>a</sub>)
             are (0.310, 68, −1, 0) for constant dark energy and (0.316, 67.24, −0.727, −1.05) for evolving dark
-            energy. Today’s expansion rate <i>H</i><sub>0</sub> is in km s⁻¹ Mpc⁻¹.
+            energy. Today’s expansion rate <span class="math"><i>H</i><sub>0</sub></span> is in
+            <span class="units">km s<sup>−1</sup> Mpc<sup>−1</sup></span>.
           </p>
           <p>
             The gold mark on the timeline identifies when the expansion starts accelerating. In these models,
             the <a href="https://arxiv.org/pdf/1204.5493#page=3">acceleration equation</a> gives 1 +
             3<i>w</i>(<i>a</i>) Ω<sub>de</sub>(<i>a</i>) = 0 at the transition. The mark moves when you switch
-            models. The two sets of inputs also differ in Ω<sub>m,0</sub> and <i>H</i><sub>0</sub>.
+            models. The two sets of inputs also differ in Ω<sub>m,0</sub> and <span class="math"><i>H</i><sub>0</sub></span>.
           </p>
           <p>
             For this illustration we also assume Ω<sub>b,0</sub> = 0.049 and σ<sub>8,0</sub> = 0.80 in both
             models. Each density fraction refers to the critical density at that epoch. We solve for the linear
-            growth factor <i>D</i> in general relativity, setting <i>D</i>(1) = 1. This gives <i>f</i>σ₈ = σ<sub
+            growth factor <i>D</i> in general relativity, setting <i>D</i>(1) = 1. This gives
+            <span class="math"><i>fσ</i><sub>8</sub></span> = σ<sub
               >8,0</sub
             >
             d<i>D</i>/d ln <i>a</i> independently of the particle tracks.
@@ -127,10 +140,10 @@
         <div>
           <h3>From simulated universes to ΛCDM fits</h3>
           <p>
-            The <a href="index.html#ensemble">animation</a> revisits the experiment in
+            The <a href="./#ensemble">animation</a> revisits the experiment in
             <a href="https://arxiv.org/html/2412.04430v2#S3.SS2">Tang et al. (2025), §III.2 and Figure 3</a>.
             Each dot shows a choice of dark energy parameters in w(a) = w₀ + wₐ(1 − a), where a is the scale
-            factor. The cross marks ΛCDM at (−1, 0). Each draw also has its own input Ωₘ and H₀.
+            factor. The cross marks ΛCDM at (−1, 0). Each draw also has its own input Ωₘ and <span class="math"><i>H</i><sub>0</sub></span>.
           </p>
           <p>
             The <a href="https://github.com/trivialTZ/DM_DE_Signals_in_SNe_BAO_CMB/tree/c2d40fedef5beaf1379f9e325b9cd03159db8d97/refit">updated calculation</a>
@@ -142,7 +155,7 @@
           <p>
             The thin curves show examples of individual fits. Each thick curve sums Gaussian approximations
             for one probe, centered on the best fits with widths from the local likelihood curvature. We scale
-            each sum to its own maximum. The numbers mark the peaks. Supernova distances alone leave H₀
+            each sum to its own maximum. The numbers mark the peaks. Supernova distances alone leave <span class="math"><i>H</i><sub>0</sub></span>
             undetermined without an external calibration.
           </p>
           <p>
@@ -180,7 +193,7 @@
           <p>
             The synthetic galaxies illustrate this simplified model. In our separate
             <a href="https://arxiv.org/html/2506.04201v1#S3.SS5">SLSim study (Tang et al. 2025, §3.5)</a>,
-            ignoring external convergence entirely biased <i>H</i><sub>0</sub> high by 1.02% on average for
+            ignoring external convergence entirely biased <span class="math"><i>H</i><sub>0</sub></span> high by 1.02% on average for
             lensed active galactic nuclei. Omitting only the nonlinear correction shifted the mean by about
             0.1%.
           </p>
@@ -216,7 +229,7 @@
             The viewer renders 113,762 tracers from a slice through the final snapshot. Moving across the image
             changes the viewing angle. Color and brightness emphasize density and depth. The volume has
             arbitrary length units and contains no survey data. The image shows positions only and cannot be
-            used to estimate <i>f</i>σ₈.
+            used to estimate <span class="math"><i>fσ</i><sub>8</sub></span>.
           </p>
         </div>
       </article>
@@ -361,7 +374,7 @@
     <footer>
       <div class="wrap">
         <div class="end">
-          <a href="index.html" class="signature">Xianzhe TZ Tang <span lang="zh-Hans">唐贤哲</span></a>
+          <a href="./" class="signature">Xianzhe Tang <span lang="zh-Hans">唐贤哲</span></a>
           <div class="socials">
             <a class="contact" href="mailto:tztang@bu.edu"
               ><svg

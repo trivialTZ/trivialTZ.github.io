@@ -1,3 +1,10 @@
+// Folder links resolve to index.html on the web. Direct local previews need a filename.
+if (location.protocol === "file:") {
+  for (const link of document.querySelectorAll('a[href="./"], a[href^="./#"]')) {
+    link.setAttribute("href", "index.html" + link.getAttribute("href").slice(2));
+  }
+}
+
 const menu = document.querySelector("#menu");
 const nav = document.querySelector("#nav");
 menu.hidden = false;

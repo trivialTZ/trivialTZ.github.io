@@ -3,21 +3,74 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Xianzhe TZ Tang · Observational Cosmology</title>
-    <meta
-      name="description"
-      content="Xianzhe TZ Tang (唐贤哲), astronomy graduate student at Boston University. Research on cosmic expansion, dark energy and the Hubble constant with Type Ia supernovae and strong gravitational lenses."
-    />
+    <title>Xianzhe Tang (唐贤哲) · Observational Cosmology</title>
+    <meta name="description" content="Xianzhe Tang (唐贤哲), also known as TZ Tang, studies cosmic expansion and dark energy at Boston University using Type Ia supernovae and strong lensing." />
     <meta name="theme-color" content="#ffffff" />
-    <meta property="og:title" content="Xianzhe TZ Tang · Observational Cosmology" />
-    <meta
-      property="og:description"
-      content="Xianzhe TZ Tang (唐贤哲), astronomy graduate student at Boston University. Research on cosmic expansion, dark energy and the Hubble constant with Type Ia supernovae and strong gravitational lenses."
-    />
+    <link rel="canonical" href="https://trivialtz.github.io/" />
+    <meta property="og:site_name" content="Xianzhe Tang" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://trivialtz.github.io/" />
+    <meta property="og:title" content="Xianzhe Tang (唐贤哲) · Observational Cosmology" />
+    <meta property="og:description" content="Xianzhe Tang (唐贤哲), also known as TZ Tang, studies cosmic expansion and dark energy at Boston University using Type Ia supernovae and strong lensing." />
+    <meta property="og:image" content="https://trivialtz.github.io/images/sn1994d.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="1280" />
+    <meta property="og:image:alt" content="Hubble Space Telescope view of supernova SN 1994D in the galaxy NGC 4526." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image:alt" content="Hubble Space Telescope view of supernova SN 1994D in the galaxy NGC 4526." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "@id": "https://trivialtz.github.io/#profile",
+        "url": "https://trivialtz.github.io/",
+        "name": "Xianzhe Tang (唐贤哲) · Observational Cosmology",
+        "description": "Xianzhe Tang (唐贤哲), also known as TZ Tang, studies cosmic expansion and dark energy at Boston University using Type Ia supernovae and strong lensing.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@type": "WebSite",
+          "@id": "https://trivialtz.github.io/#website",
+          "url": "https://trivialtz.github.io/",
+          "name": "Xianzhe Tang",
+          "alternateName": [
+            "唐贤哲",
+            "TZ Tang"
+          ]
+        },
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "https://trivialtz.github.io/#person",
+          "name": "Xianzhe Tang",
+          "givenName": "Xianzhe",
+          "familyName": "Tang",
+          "alternateName": [
+            "唐贤哲",
+            "TZ Tang",
+            "Xianzhe TZ Tang"
+          ],
+          "url": "https://trivialtz.github.io/",
+          "description": "Astronomy graduate student at Boston University studying the expansion of the Universe with Type Ia supernovae and strong gravitational lenses.",
+          "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "Boston University",
+            "url": "https://www.bu.edu/"
+          },
+          "sameAs": [
+            "https://www.bu.edu/astronomy/profile/tz-tang/",
+            "https://sites.bu.edu/cosmology/profile/tz-xianzhe-tang/",
+            "https://orcid.org/0009-0007-3185-7030",
+            "https://inspirehep.net/authors/2913371",
+            "https://scholar.google.com/citations?user=2SkOWNIAAAAJ",
+            "https://github.com/trivialTZ"
+          ]
+        }
+      }
+    </script>
     <link rel="icon" href="favicon.svg?v=a" type="image/svg+xml" />
     <link rel="preload" href="fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="fonts/fraunces-latin-full-italic.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="styles.css?v=ensemble1" />
+    <link rel="stylesheet" href="styles.css?v=math1" />
     <script defer src="site.js?v=paper"></script>
     <script defer src="lightcurve.js"></script>
     <script defer src="lens.js?v=black"></script>
@@ -33,7 +86,7 @@
     <a class="skip" href="#main">Skip to content</a>
     <header class="masthead">
       <div class="wrap bar">
-        <a class="mark" href="index.html" aria-label="Xianzhe TZ Tang, home">
+        <a class="mark" href="./" aria-label="Xianzhe TZ Tang, home">
           <img src="images/logo.svg" alt="" width="408" height="306" />
         </a>
         <button hidden type="button" id="menu" aria-expanded="false" aria-label="Menu" aria-controls="nav">
@@ -62,7 +115,7 @@
           </svg>
         </button>
         <nav id="nav" aria-label="Main">
-          <a href="index.html" aria-current="page">Home</a><a href="#research">Research</a
+          <a href="./" aria-current="page">Home</a><a href="#research">Research</a
           ><a href="research.html">Publications</a><a href="code.html">Software</a
           ><a href="cv.html"
             ><svg
@@ -242,15 +295,15 @@
                 ><small class="units"><i>a</i> = <span id="scale-factor">1.000</span></small>
               </div>
               <div>
-                <small>Expansion <i>H</i>(<i>z</i>)</small><b id="rate">67.24</b
-                ><small class="units">km s⁻¹ Mpc⁻¹</small>
+                <small>Expansion <span class="math"><i>H</i>(<i>z</i>)</span></small><b id="rate">67.24</b
+                ><small class="units">km s<sup>−1</sup> Mpc<sup>−1</sup></small>
               </div>
               <a href="#lenses"
-                ><small>Today’s rate <i>H</i>₀</small><b id="now-rate">67.24</b
-                ><small class="units">km s⁻¹ Mpc⁻¹</small></a
+                ><small>Today’s rate <span class="math"><i>H</i><sub>0</sub></span></small><b id="now-rate">67.24</b
+                ><small class="units">km s<sup>−1</sup> Mpc<sup>−1</sup></small></a
               >
               <a href="#growth"
-                ><small>Growth <i>f</i>σ₈</small><b id="growth-value">0.421</b></a
+                ><small>Growth <span class="math"><i>fσ</i><sub>8</sub></span></small><b id="growth-value">0.421</b></a
               >
             </div>
             <div class="budget">
@@ -310,7 +363,9 @@
               </div>
               <div class="switch fit-quantity" role="group" aria-label="Quantity inferred under ΛCDM">
                 <button type="button" aria-pressed="true">Matter density Ωₘ</button>
-                <button type="button" aria-pressed="false">Hubble constant H₀</button>
+                <button type="button" aria-pressed="false" aria-label="Hubble constant H₀">
+                  Hubble constant <span class="math"><i>H</i><sub>0</sub></span>
+                </button>
               </div>
             </div>
             <figcaption>
@@ -414,12 +469,12 @@
             <p>
               A galaxy can split the light of a distant quasar into multiple images. We see a single flicker at
               different times in each image. Those delays help us measure today’s expansion rate, the Hubble
-              constant <strong>H₀</strong>.
+              constant <strong class="math"><i>H</i><sub>0</sub></strong>.
             </p>
             <p>
               Extra matter along the line of sight can widen the image separation enough for a lens to enter a
               survey. In our simulated sample of lensed active galaxies, ignoring this extra focusing would bias
-              H₀ high by <strong>about 1%</strong>.
+              <span class="math"><i>H</i><sub>0</sub></span> high by <strong>about 1%</strong>.
             </p>
             <div class="links">
               <a class="text-link" href="research.html#lensing"
@@ -683,7 +738,7 @@
             <p>
               By comparing supernova distances with host galaxy redshifts, I study how galaxies move along our
               line of sight relative to the cosmic expansion. Correlations in these peculiar velocities
-              constrain <i>f</i>σ₈, a measure of how rapidly matter clusters.
+              constrain <span class="math"><i>fσ</i><sub>8</sub></span>, a measure of how rapidly matter clusters.
             </p>
           </div>
         </div>
@@ -919,7 +974,7 @@
     <footer>
       <div class="wrap">
         <div class="end">
-          <a href="index.html" class="signature">Xianzhe TZ Tang <span lang="zh-Hans">唐贤哲</span></a>
+          <a href="./" class="signature">Xianzhe Tang <span lang="zh-Hans">唐贤哲</span></a>
           <div class="socials">
             <a class="contact" href="mailto:tztang@bu.edu"
               ><svg

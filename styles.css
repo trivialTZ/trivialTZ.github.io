@@ -2437,6 +2437,27 @@ footer {
 .readout > :last-child {
   width: 20%;
 }
+/* Keep Latin and Greek variables together, with upright digits on a shared subscript baseline. */
+.math {
+  font-family: STIXGeneral, "Times New Roman", "Liberation Serif", serif;
+  font-size: 1.14em;
+  font-variant-numeric: normal;
+  line-height: 0;
+  white-space: nowrap;
+}
+.math sub {
+  font-size: 0.73em;
+  line-height: 0;
+  vertical-align: -0.26em;
+}
+.units sup {
+  font-size: 0.75em;
+  line-height: 0;
+  vertical-align: 0.44em;
+}
+.readout .math {
+  margin-inline-start: 0.08em;
+}
 .gauge small,
 .amounts {
   color: var(--copy);
